@@ -1,0 +1,10 @@
+[package]
+name = "play_audio_av"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kira = "0.11.0"
+rsmpeg = "0.18.0"
+rusty_ffmpeg = "0.16.7"
+smol = "2.0.2"
